@@ -1,0 +1,12 @@
+.local/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.mp4
+*.mov
+*.png
+*.log
+.env*
+.DS_Store
+.board-verifier
